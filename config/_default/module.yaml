@@ -1,9 +1,0 @@
-imports:
-  # Core theme
-  - path: github.com/hugolify/hugolify-theme/v2
-
-  # Icons: Lucide by default, Simple Icons for brands
-  - path: github.com/hugolify/hugolify-theme-icons
-
-  # Styling and JS
-  - path: github.com/hugolify/hugolify-theme-design-system
