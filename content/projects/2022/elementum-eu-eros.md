@@ -10,7 +10,7 @@ projects_types: Cottage
 projects_tag:
   - Cabin
 image:
-  src: /images/uploads/nachelle-nocom-51adhgg5KkE-unsplash.jpg
+  src: https://res.cloudinary.com/uncinq/image/upload/v1796397214/nachelle-nocom-51adhgg5KkE-unsplash_hzkwdj.jpg
 datas:
   - title: Lieu
     text: Chamonix, France

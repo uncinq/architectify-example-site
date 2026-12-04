@@ -14,20 +14,20 @@ contact:
   email: contact@lawyerify.io
   fax: +44 20 5644 6730
 image:
-  src: /images/uploads/alex-block-jAj5yVH8Ooc-unsplash.jpg
+  src: https://res.cloudinary.com/uncinq/image/upload/v1773070949/alex-block-jAj5yVH8Ooc-unsplash_jab6i6.jpg
   credit: Photo de [Alex Block](https://unsplash.com/@alexblock?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/)
 blocks:
   - type: figure
     grid: small
     offset: end
     figure:
-      src: /images/uploads/damiano-baschiera---JMu66-v_A-unsplash.jpg
+      src: https://res.cloudinary.com/uncinq/image/upload/v1773070949/damiano-baschiera---JMu66-v_A-unsplash_nda3qb.jpg
       credit: Photo of [Damiano Baschiera](https://unsplash.com/es/@damiano_baschiera?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/fr/photos/--JMu66-v_A?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
   - type: figure
     grid: medium
     offset: center
     figure:
-      src: /images/uploads/damiano-baschiera-1ornuE94Kb8-unsplash.jpg
+      src: https://res.cloudinary.com/uncinq/image/upload/v1773070949/damiano-baschiera-1ornuE94Kb8-unsplash_jy76zc.jpg
       credit: Photo of [Damiano Baschiera](https://unsplash.com/es/@damiano_baschiera?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/fr/photos/--JMu66-v_A?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
   - type: map
     location: '{"type":"Point","coordinates":[-0.136439,51.509865]}'

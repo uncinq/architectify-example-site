@@ -10,7 +10,7 @@ categories: Donec maximus a nulla ut feugiat
 authors:
   - lea-morin
 image:
-  src: /images/uploads/marcello-gennari-swUzAzN42HQ-unsplash.jpg
+  src: https://res.cloudinary.com/uncinq/image/upload/v1796398247/marcello-gennari-swUzAzN42HQ-unsplash_ywkpgw.jpg
   credit: Photo by [Marcello Gennari](https://unsplash.com/@marcello54) on [Unsplash](https://unsplash.com/)
 ---
 

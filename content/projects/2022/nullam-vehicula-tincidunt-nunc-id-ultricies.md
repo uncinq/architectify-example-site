@@ -6,5 +6,5 @@ title: Nullam vehicula tincidunt nunc id ultricies
 description: In sit amet magna id ligula aliquet facilisis sit amet vel sapien.
 projects_types: House
 image:
-  src: /images/uploads/r-architecture-wJAOeXvxudM-unsplash.jpg
+  src: https://res.cloudinary.com/uncinq/image/upload/v1773076243/r-architecture-wJAOeXvxudM-unsplash_ze3zmf.jpg
 ---

@@ -13,20 +13,20 @@ contact:
   phone: +33 (0) 1 42 34 56 10
   fax: +33 (0) 1 42 34 56 11
 image:
-  src: /images/uploads/john-towner-Hf4Ap1-ef40-unsplash.jpg
+  src: https://res.cloudinary.com/uncinq/image/upload/v1773070980/john-towner-Hf4Ap1-ef40-unsplash_uemlkp.jpg
   credit: Photo of [John Towner](https://unsplash.com/@heytowner) on [Unsplash](https://unsplash.com/)
 blocks:
   - type: figure
     grid: medium
     offset: end
     figure:
-      src: /images/uploads/nil-castellvi-ZG5_505mUog-unsplash.jpg
+      src: https://res.cloudinary.com/uncinq/image/upload/v1773070984/nil-castellvi-ZG5_505mUog-unsplash_fzhopy.jpg
       credit: Photo of [Nil Castellví](https://unsplash.com/@nilcaste) on [Unsplash](https://unsplash.com/)
   - type: figure
     grid: small
     offset: center
     figure:
-      src: /images/uploads/dylan-mullins-qpdV9j_4htA-unsplash.jpg
+      src: https://res.cloudinary.com/uncinq/image/upload/v1773070948/dylan-mullins-qpdV9j_4htA-unsplash_wjhylk.jpg
       credit: Photo of [Dylan Mullins](https://unsplash.com/@dylanmullins) on [Unsplash](https://unsplash.com)
   - type: map
     location: '{"type":"Point","coordinates":[2.35,48.8577012]}'

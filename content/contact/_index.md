@@ -35,6 +35,6 @@ blocks:
   - type: figure
     grid: medium
     figure:
-      src: /images/uploads/daniel-mccullough-HtBlQdxfG9k-unsplash.jpg
+      src: https://res.cloudinary.com/uncinq/image/upload/v1796397132/daniel-mccullough-HtBlQdxfG9k-unsplash_fek8gf.jpg
       credit: Photo de [Daniel McCullough](https://unsplash.com/@d_mccullough) sur [Unsplash](https://unsplash.com/)
 ---

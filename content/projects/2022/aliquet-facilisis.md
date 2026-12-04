@@ -10,7 +10,7 @@ projects_tags:
   - minimalist
   - scandinavian
 image:
-  src: /images/uploads/r-architecture-wDDfbanbhl8-unsplash.jpg
+  src: https://res.cloudinary.com/uncinq/image/upload/v1773076242/r-architecture-wDDfbanbhl8-unsplash_lkreur.jpg
   credit:
     Photo de [R ARCHITECTURE](https://unsplash.com/@rarchitecture_melbourne?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
     on [Unsplash](https://unsplash.com/)
@@ -19,7 +19,7 @@ datas:
     text: Melbourne, Australie
 images:
   - half: true
-    src: /images/uploads/r-architecture-IR6DoHgwUvo-unsplash.jpg
+    src: https://res.cloudinary.com/uncinq/image/upload/v1773076240/r-architecture-IR6DoHgwUvo-unsplash_hofqrh.jpg
     credit:
       Photo de [R ARCHITECTURE](https://unsplash.com/@rarchitecture_melbourne?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
       on
@@ -30,19 +30,19 @@ images:
       Photo de [R ARCHITECTURE](https://unsplash.com/@rarchitecture_melbourne?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
       on
       [Unsplash](https://unsplash.com/)
-    src: /images/uploads/r-architecture-U6Ds9z7i3VQ-unsplash.jpg
+    src: https://res.cloudinary.com/uncinq/image/upload/v1773076241/r-architecture-U6Ds9z7i3VQ-unsplash_ltn0es.jpg
   - half: true
     credit:
       Photo de [R ARCHITECTURE](https://unsplash.com/@rarchitecture_melbourne?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
       on
       [Unsplash](https://unsplash.com/)
-    src: /images/uploads/r-architecture-UypLIU-gkK8-unsplash.jpg
+    src: https://res.cloudinary.com/uncinq/image/upload/v1773076241/r-architecture-UypLIU-gkK8-unsplash_rp6chr.jpg
   - half: true
     credit:
       Photo de [R ARCHITECTURE](https://unsplash.com/@rarchitecture_melbourne?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
       on
       [Unsplash](https://unsplash.com/)
-    src: /images/uploads/r-architecture-M6E8SO73MPY-unsplash.jpg
+    src: https://res.cloudinary.com/uncinq/image/upload/v1773076241/r-architecture-M6E8SO73MPY-unsplash_qcaqjm.jpg
     legend: Salle de bain
 ---
 

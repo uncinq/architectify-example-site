@@ -6,7 +6,7 @@ description: Lorem ipsum dolor sit amet, consectetur adipiscing
   commodo. Suspendisse id ipsum vehicula, tempus eros non, facilisis metus.
   Suspendisse cursus ut tortor sed mattis.
 image:
-  src: /images/uploads/michael-dam-mez3pofgs_k-unsplash.jpg
+  src: https://res.cloudinary.com/uncinq/image/upload/v1773070980/michael-dam-mez3pofgs_k-unsplash_xuhkgt.jpg
 contact:
   email: tempus@lorem-ipsum.com
   phone: +33 (0) 1 12 34 56 78

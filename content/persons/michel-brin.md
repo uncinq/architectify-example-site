@@ -5,7 +5,7 @@ description: Vivamus vestibulum ac purus at pulvinar. Pellentesque rutrum massa
   consectetur fermentum luctus. Aenean tempor ipsum sed mauris mattis, ac
   finibus urna pellentesque.
 image:
-  src: /images/uploads/nick-karvounis-jyo_szjgvuw-unsplash.jpg
+  src: https://res.cloudinary.com/uncinq/image/upload/v1773070983/nick-karvounis-jyo_szjgvuw-unsplash_drmm63.jpg
   credit: Photo de [Philip Martin](https://unsplash.com/@phlmrtn?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com)
 contact:
   email: tempus@consequat.com

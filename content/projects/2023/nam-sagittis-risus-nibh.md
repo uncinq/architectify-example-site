@@ -9,7 +9,7 @@ projects_tags:
   - minimalist
   - scandinavian
 image:
-  src: /images/uploads/rodeo-project-management-software-PYqzYhTNjho-unsplash.jpg
+  src: https://res.cloudinary.com/uncinq/image/upload/v1796397793/rodeo-project-management-software-PYqzYhTNjho-unsplash_ned4bx.jpg
   credit:
     Photo de [Rodeo Project Management Software](https://unsplash.com/@getrodeo?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
     on [Unsplash](https://unsplash.com/)

@@ -15,7 +15,7 @@ blocks:
     background: false
     grid: large
     figure:
-      src: /images/uploads/daniel-mccullough-HtBlQdxfG9k-unsplash.jpg
+      src: https://res.cloudinary.com/uncinq/image/upload/v1796397132/daniel-mccullough-HtBlQdxfG9k-unsplash_fek8gf.jpg
       credit: Photo de [Daniel McCullough](https://unsplash.com/@d_mccullough?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/fr/photos/HtBlQdxfG9k?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText")
   - type: editorial
     direction: ltr
@@ -23,7 +23,7 @@ blocks:
     surtitle: Suspendisse sed dui sollicitudin
     title: Sed eros nisl, tempus eget tempor quis, laoreet ac odio. Aenean tristique metus vitae mollis imperdiet.
     image:
-      src: /images/uploads/trym-robberstad-y9Kb_tQllbk-unsplash.jpg
+      src: https://res.cloudinary.com/uncinq/image/upload/v1796397402/trym-robberstad-y9Kb_tQllbk-unsplash_zooh6h.jpg
     cta:
       text: Suspendisse sed dui sollicitudin
       url: '#'
@@ -33,7 +33,7 @@ blocks:
     surtitle: Vestibulum consequat sit amet
     title: Sed eros nisl, tempus eget tempor quis, laoreet ac odio. Aenean tristique metus vitae mollis imperdiet.
     image:
-      src: /images/uploads/pedro-miranda-3QzMBrvCeyQ-unsplash.jpg
+      src: https://res.cloudinary.com/uncinq/image/upload/v1796397221/pedro-miranda-3QzMBrvCeyQ-unsplash_lyw78t.jpg
     cta:
       text: Suspendisse sed dui sollicitudin
       url: '#'
