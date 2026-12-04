@@ -9,7 +9,7 @@ categories: Lorem ipsum
 authors:
   - lea-morin
 image:
-  src: /images/uploads/ipek-aydogdu-t8KQP8uzNrM-unsplash.jpg
+  src: https://res.cloudinary.com/uncinq/image/upload/v1796398277/ipek-aydogdu-t8KQP8uzNrM-unsplash_zrduez.jpg
   credit: Photo by [İpek Aydoğdu](https://unsplash.com/@ipekaydogdu) on [Unsplash](https://unsplash.com/)
 ---
 

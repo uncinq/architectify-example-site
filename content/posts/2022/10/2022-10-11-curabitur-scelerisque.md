@@ -14,7 +14,7 @@ author:
   - lea-morin
   - frederic-dupond
 image:
-  src: /images/uploads/darwin-vegher-mV4oTSZR4eA-unsplash.jpg
+  src: https://res.cloudinary.com/uncinq/image/upload/v1796398271/darwin-vegher-mV4oTSZR4eA-unsplash_xieohq.jpg
   credit: Photo by [Darwin Vegher](https://unsplash.com/@darwiiiin) on [Unsplash](https://unsplash.com/)
 ---
 
@@ -27,17 +27,3 @@ Curabitur scelerisque sollicitudin lobortis. Sed pharetra, massa eu varius egest
 ### Donec quis tristique elit
 
 Quisque vestibulum, mi eget semper laoreet, odio quam ullamcorper turpis, auctor fermentum magna leo eget nisi. Fusce id imperdiet nunc. Mauris tincidunt velit sed rhoncus tincidunt. Vestibulum vulputate odio eget risus lacinia, eget sollicitudin lectus dictum. Donec varius velit nisi, a accumsan odio molestie ut. Donec quis tristique elit. Nunc tempus tempor neque a fringilla.
-
-## Shortcodes
-
-### Figure
-
-{{< figure src="/images/uploads/avel-chuklanov-IB0VA6VdqBw-unsplash.jpg" legend="Fusce id imperdiet nunc" credit="Avel Chuklanov" >}}
-
-### Vimeo
-
-{{< vimeo 146022717 vimeo >}}
-
-### Youtube
-
-{{< youtube id="t9H_Jl1rc6k" title="Proin maximus" class="youtube" >}}

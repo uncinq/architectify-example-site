@@ -10,7 +10,7 @@ tags:
   - Lorem
   - Ipsum
 image:
-  src: /images/uploads/volodymyr-kondriianenko-n2EXdta0MeM-unsplash.jpg
+  src: https://res.cloudinary.com/uncinq/image/upload/v1796398213/volodymyr-kondriianenko-n2EXdta0MeM-unsplash_jwyejw.jpg
   credit: Photo by [Volodymyr Kondriianenko](https://unsplash.com/@entrpswn) on [Unsplash](https://unsplash.com/)
 ---
 

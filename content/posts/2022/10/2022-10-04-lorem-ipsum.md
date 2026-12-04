@@ -9,7 +9,7 @@ categories: Lorem ipsum
 authors:
   - lea-morin
 image:
-  src: /images/uploads/dfy-FdJTAlZaeOA-unsplash.jpg
+  src: https://res.cloudinary.com/uncinq/image/upload/v1796398281/dfy-FdJTAlZaeOA-unsplash_szwwx2.jpg
   credit: Photo by [DFY®](https://unsplash.com/@dfy_seoul) on [Unsplash](https://unsplash.com/)
 ---
 

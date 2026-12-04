@@ -10,7 +10,7 @@ categories: Donec maximus a nulla ut feugiat
 authors:
   - frederic-dupond
 image:
-  src: /images/uploads/matic-kozinc-njYp4KqjqF8-unsplash.jpg
+  src: https://res.cloudinary.com/uncinq/image/upload/v1796398259/matic-kozinc-njYp4KqjqF8-unsplash_vrwwd8.jpg
   credit: Photo by [Matic Kozinc](https://unsplash.com/@mtckznc) on [Unsplash](https://unsplash.com/)
 ---
 

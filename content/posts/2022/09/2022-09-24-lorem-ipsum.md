@@ -9,7 +9,7 @@ categories: Lorem ipsum
 authors:
   - michel-brin
 image:
-  src: /images/uploads/tandem-x-visuals-qluESDgit1U-unsplash.jpg
+  src: https://res.cloudinary.com/uncinq/image/upload/v1796398233/tandem-x-visuals-qluESDgit1U-unsplash_nxjb8x.jpg
   credit: Photo by [Tandem X Visuals](https://unsplash.com/@tandemxvisuals) on [Unsplash](https://unsplash.com/)
 ---
 
