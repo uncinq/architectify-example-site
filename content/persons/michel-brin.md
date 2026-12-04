@@ -9,7 +9,7 @@ image:
   credit: Photo de [Philip Martin](https://unsplash.com/@phlmrtn?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com)
 contact:
   email: tempus@consequat.com
-  twitter: consequat
+  x: consequat
 persons_places:
   - paris
 ---

@@ -10,7 +10,7 @@ image:
 contact:
   email: tempus@lorem-ipsum.com
   phone: +33 (0) 1 12 34 56 78
-  twitter: tempus
+  x: tempus
   linkedin: https://www.linkedin.com
   instagram: elementum
 persons_places:

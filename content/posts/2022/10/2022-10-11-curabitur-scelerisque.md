@@ -34,10 +34,6 @@ Quisque vestibulum, mi eget semper laoreet, odio quam ullamcorper turpis, auctor
 
 {{< figure src="/images/uploads/avel-chuklanov-IB0VA6VdqBw-unsplash.jpg" legend="Fusce id imperdiet nunc" credit="Avel Chuklanov" >}}
 
-### Twitter
-
-{{< tweet user="SanDiegoZoo" id="1453110110599868418" >}}
-
 ### Vimeo
 
 {{< vimeo 146022717 vimeo >}}

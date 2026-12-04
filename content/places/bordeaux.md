@@ -14,7 +14,7 @@ contact:
   email: contact@architectify.io
   fax: +33 (0) 1 12 34 56 78
   linkedin: '#'
-  twitter: '#'
+  x: '#'
 image:
   src: /images/uploads/zdenek-klein-hImNgLZlF6g-unsplash.jpg
   credit: Photo of [Zdenek Klein](https://unsplash.com/pt-br/@zdenekklein?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/)

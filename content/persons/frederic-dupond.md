@@ -9,7 +9,7 @@ image:
   credit: Photo de [Philip Martin](https://unsplash.com/@phlmrtn?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com)
 contact:
   email: elementum@email.com
-  twitter: elementum
+  x: elementum
 persons_places:
   - bordeaux
 ---
