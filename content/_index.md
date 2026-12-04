@@ -10,7 +10,8 @@ blocks:
     show_more: false
     background: false
     section: projects
-    title: Latest projects
+    heading:
+      title: Latest projects
   - type: figure
     background: false
     grid: large
@@ -38,18 +39,10 @@ blocks:
       text: Suspendisse sed dui sollicitudin
       url: '#'
   - type: latest
-    count: 3
-    show_more: false
-    background: false
-    title: Latest publications
     section: publications
-  - type: selected
-    show_more: true
-    background: false
-    title: Sed eros nisl, tempus eget tempor quis, laoreet ac odio.
-    text: Nam sodales ut arcu at ullamcorper. Suspendisse sed dui sollicitudin, aliquet diam in, aliquam arcu. Vestibulum consequat sit amet est eleifend laoreet.
-    section: places
-    items:
-      - Paris
-      - Bordeaux
+    ui:
+      align: center
+      count: 3
+    heading:
+      title: Latest publications
 ---
