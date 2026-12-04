@@ -10,13 +10,13 @@ blocks:
   - type: informations
     items:
       - title: Duis placerat quam et ante pellentesque
-        icon: telephone
+        icon: phone
         cta:
           blank: true
           text: + 33 (0) 5 12 34 56 78
           url: tel:+33512345678
       - title: Vestibulum sed bibendum
-        icon: envelope-at
+        icon: mail
         cta:
           blank: true
           text: bibendum@pellentesque.com

@@ -1,10 +1,10 @@
 {
   "name": "architectify-example-site",
   "version": "1.0.12",
-  "homepage": "https://www.hugolify.io",
-  "repository": "https://github.com/hugolify/architectify-example-site",
+  "homepage": "https://www.architectify.io",
+  "repository": "https://github.com/uncinq/architectify-example-site",
   "bugs": {
-    "url": "https://github.com/hugolify/architectify-example-site/issues"
+    "url": "https://github.com/uncinq/architectify-example-site/issues"
   },
   "author": {
     "email": "sebousan@gmail.com",
