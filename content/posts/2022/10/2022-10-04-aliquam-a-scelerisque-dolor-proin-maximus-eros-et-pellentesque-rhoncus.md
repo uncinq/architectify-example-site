@@ -10,7 +10,7 @@ authors:
   - lea-morin
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1796398277/ipek-aydogdu-t8KQP8uzNrM-unsplash_zrduez.jpg
-  credit: Photo by [İpek Aydoğdu](https://unsplash.com/@ipekaydogdu) on [Unsplash](https://unsplash.com/)
+  credit: Photo de [İpek Aydoğdu](https://unsplash.com/@ipekaydogdu) sur [Unsplash](https://unsplash.com/)
 ---
 
 ## Lorem ipsum

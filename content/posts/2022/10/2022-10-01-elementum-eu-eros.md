@@ -11,7 +11,7 @@ authors:
   - frederic-dupond
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1796398236/tandem-x-visuals-2yNMsw-A2eI-unsplash_x26d5g.jpg
-  credit: Photo by [Tandem X Visuals](https://unsplash.com/@tandemxvisuals) on [Unsplash](https://unsplash.com/)
+  credit: Photo de [Tandem X Visuals](https://unsplash.com/@tandemxvisuals) sur [Unsplash](https://unsplash.com/)
 ---
 
 ## Sed eros nisl

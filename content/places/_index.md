@@ -1,7 +1,7 @@
 ---
 isIndex: true
-title: Offices
-url: offices
+title: Bureaux
+url: bureaux
 hero:
   surtitle: Vestibulum consequat
   title: Quisque ipsum nisi, tempor quis fermentum non, iaculis vel augue.

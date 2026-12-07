@@ -2,7 +2,7 @@
 isPage: true
 title: Contact
 hero:
-  title: Contact us
+  title: Contactez-nous
   text:
     Duis placerat quam et ante pellentesque, et porttitor lectus sollicitudin.
     Fusce maximus hendrerit eros, sed pulvinar erat pretium eget.

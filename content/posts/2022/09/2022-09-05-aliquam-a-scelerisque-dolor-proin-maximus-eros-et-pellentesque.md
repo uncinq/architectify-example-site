@@ -11,7 +11,7 @@ tags:
   - Ipsum
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1796398213/volodymyr-kondriianenko-n2EXdta0MeM-unsplash_jwyejw.jpg
-  credit: Photo by [Volodymyr Kondriianenko](https://unsplash.com/@entrpswn) on [Unsplash](https://unsplash.com/)
+  credit: Photo de [Volodymyr Kondriianenko](https://unsplash.com/@entrpswn) sur [Unsplash](https://unsplash.com/)
 ---
 
 ## Lorem ipsum

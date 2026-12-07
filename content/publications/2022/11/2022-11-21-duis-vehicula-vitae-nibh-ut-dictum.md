@@ -8,8 +8,8 @@ description: Vivamus iaculis libero arcu, sed pellentesque nisl lacinia eget.
   turpis egestas.
 image:
   credit:
-    Photo by [NMG Network](https://unsplash.com/es/@nmgnetwork?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
-    on [Unsplash](https://unsplash.com/fr/photos/1OuY1iPO7pk?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
+    Photo de [NMG Network](https://unsplash.com/es/@nmgnetwork?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
+    sur [Unsplash](https://unsplash.com/fr/photos/1OuY1iPO7pk?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
   src: https://res.cloudinary.com/uncinq/image/upload/v1796397207/nmg-network-1OuY1iPO7pk-unsplash_ypro7f.jpg
 press:
   url: https://lipsum.com/

@@ -6,13 +6,13 @@ title: Nam sagittis risus nibh
 description: Sed eros nisl, tempus eget tempor quis, laoreet ac odio. Aenean tristique metus vitae mollis imperdiet.
 projects_types: Restaurant
 projects_tags:
-  - minimalist
-  - scandinavian
+  - minimaliste
+  - scandinave
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1796397793/rodeo-project-management-software-PYqzYhTNjho-unsplash_ned4bx.jpg
   credit:
     Photo de [Rodeo Project Management Software](https://unsplash.com/@getrodeo?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
-    on [Unsplash](https://unsplash.com/)
+    sur [Unsplash](https://unsplash.com/)
 datas:
   - title: Lieu
     text: Amsterdam, Pays-Bas

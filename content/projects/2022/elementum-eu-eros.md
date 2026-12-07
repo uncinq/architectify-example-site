@@ -6,9 +6,9 @@ title: Ut elementum eu eros
 description: Phasellus ut facilisis tellus. Nullam tempus enim id tempus
   convallis. Nullam vehicula tincidunt nunc id ultricies. In sit amet magna id
   ligula aliquet facilisis sit amet vel sapien.
-projects_types: Cottage
+projects_types: Chalet
 projects_tag:
-  - Cabin
+  - Cabane
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1796397214/nachelle-nocom-51adhgg5KkE-unsplash_hzkwdj.jpg
 datas:

@@ -11,7 +11,7 @@ authors:
   - lea-morin
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1796398247/marcello-gennari-swUzAzN42HQ-unsplash_ywkpgw.jpg
-  credit: Photo by [Marcello Gennari](https://unsplash.com/@marcello54) on [Unsplash](https://unsplash.com/)
+  credit: Photo de [Marcello Gennari](https://unsplash.com/@marcello54) sur [Unsplash](https://unsplash.com/)
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam lacinia ligula non facilisis eleifend. Cras at gravida ipsum. Donec quam erat, fermentum nec commodo sed, tincidunt vitae nisl.

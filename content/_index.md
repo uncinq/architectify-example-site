@@ -1,9 +1,9 @@
 ---
 isIndex: true
-title: Home
+title: Accueil
 hero:
   surtitle: Praesent tempor
-  title: Aenean tristique metus vitaer projects
+  title: Aenean tristique metus vitaer projets
 blocks:
   - type: latest
     count: 6
@@ -11,13 +11,13 @@ blocks:
     background: false
     section: projects
     heading:
-      title: Latest projects
+      title: Derniers projets
   - type: figure
     background: false
     grid: large
     figure:
       src: https://res.cloudinary.com/uncinq/image/upload/v1796397132/daniel-mccullough-HtBlQdxfG9k-unsplash_fek8gf.jpg
-      credit: Photo de [Daniel McCullough](https://unsplash.com/@d_mccullough?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/fr/photos/HtBlQdxfG9k?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText")
+      credit: Photo de [Daniel McCullough](https://unsplash.com/@d_mccullough?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) sur [Unsplash](https://unsplash.com/fr/photos/HtBlQdxfG9k?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText")
   - type: editorial
     direction: ltr
     background: false
@@ -44,5 +44,5 @@ blocks:
       align: center
       count: 3
     heading:
-      title: Latest publications
+      title: Dernières publications
 ---

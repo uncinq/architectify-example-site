@@ -1,7 +1,7 @@
 ---
 isIndex: true
-title: Projects
-url: projects
+title: Projets
+url: projets
 hero:
   surtitle: Vestibulum consequat
   title: Praesent tempor

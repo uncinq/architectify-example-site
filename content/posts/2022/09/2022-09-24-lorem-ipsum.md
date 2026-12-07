@@ -10,7 +10,7 @@ authors:
   - michel-brin
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1796398233/tandem-x-visuals-qluESDgit1U-unsplash_nxjb8x.jpg
-  credit: Photo by [Tandem X Visuals](https://unsplash.com/@tandemxvisuals) on [Unsplash](https://unsplash.com/)
+  credit: Photo de [Tandem X Visuals](https://unsplash.com/@tandemxvisuals) sur [Unsplash](https://unsplash.com/)
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam lacinia ligula non facilisis eleifend. Cras at gravida ipsum. Donec quam erat, fermentum nec commodo sed, tincidunt vitae nisl.

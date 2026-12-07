@@ -1,4 +1,4 @@
 ---
 isIndex: false
-title: House
+title: Maison
 ---

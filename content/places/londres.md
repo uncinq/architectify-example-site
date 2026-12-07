@@ -7,7 +7,7 @@ description: Aliquam gravida posuere lectus ut volutpat. Quisque sed tortor vel
 address:
   street: 110 The Queens Walk
   zipcode: SE1 2AA
-  city: London
+  city: Londres
   country: Royaume-Uni
 contact:
   phone: +44 20 5644 6730
@@ -15,20 +15,20 @@ contact:
   fax: +44 20 5644 6730
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1773070949/alex-block-jAj5yVH8Ooc-unsplash_jab6i6.jpg
-  credit: Photo de [Alex Block](https://unsplash.com/@alexblock?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/)
+  credit: Photo de [Alex Block](https://unsplash.com/@alexblock?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) sur [Unsplash](https://unsplash.com/)
 blocks:
   - type: figure
     grid: small
     offset: end
     figure:
       src: https://res.cloudinary.com/uncinq/image/upload/v1773070949/damiano-baschiera---JMu66-v_A-unsplash_nda3qb.jpg
-      credit: Photo of [Damiano Baschiera](https://unsplash.com/es/@damiano_baschiera?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/fr/photos/--JMu66-v_A?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
+      credit: Photo de [Damiano Baschiera](https://unsplash.com/es/@damiano_baschiera?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) sur [Unsplash](https://unsplash.com/fr/photos/--JMu66-v_A?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
   - type: figure
     grid: medium
     offset: center
     figure:
       src: https://res.cloudinary.com/uncinq/image/upload/v1773070949/damiano-baschiera-1ornuE94Kb8-unsplash_jy76zc.jpg
-      credit: Photo of [Damiano Baschiera](https://unsplash.com/es/@damiano_baschiera?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/fr/photos/--JMu66-v_A?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
+      credit: Photo de [Damiano Baschiera](https://unsplash.com/es/@damiano_baschiera?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) sur [Unsplash](https://unsplash.com/fr/photos/--JMu66-v_A?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
   - type: map
     location: '{"type":"Point","coordinates":[-0.136439,51.509865]}'
     zoom: 13

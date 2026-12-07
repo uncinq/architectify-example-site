@@ -15,7 +15,7 @@ author:
   - frederic-dupond
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1796398271/darwin-vegher-mV4oTSZR4eA-unsplash_xieohq.jpg
-  credit: Photo by [Darwin Vegher](https://unsplash.com/@darwiiiin) on [Unsplash](https://unsplash.com/)
+  credit: Photo de [Darwin Vegher](https://unsplash.com/@darwiiiin) sur [Unsplash](https://unsplash.com/)
 ---
 
 ## Sed pharetra, massa eu varius egestas

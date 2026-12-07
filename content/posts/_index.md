@@ -1,7 +1,7 @@
 ---
 isIndex: true
-title: News
-url: news
+title: Actualités
+url: actualites
 hero:
   surtitle: Vestibulum consequat
   title: Suspendisse sed dui sollicitudin

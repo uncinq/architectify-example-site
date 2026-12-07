@@ -1,4 +1,5 @@
 ---
 isIndex: true
-title: Sitemap
+title: Plan du site
+url: plan-du-site
 ---

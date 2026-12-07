@@ -1,7 +1,8 @@
 ---
 isPage: true
 draft: false
-title: Privacy policy
+title: Politique de confidentialité
+url: politique-de-confidentialite
 ---
 
 ## Pellentesque in vehicula turpis

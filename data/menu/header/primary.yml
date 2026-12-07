@@ -1,9 +1,9 @@
 links:
-  # - title: Offices
-  #   url: /offices
-  - title: Projects
-    url: /projects
-  - title: News
-    url: /news
+  # - title: Bureaux
+  #   url: /bureaux
+  - title: Projets
+    url: /projets
+  - title: Actualités
+    url: /actualites
   - title: Publications
     url: /publications

@@ -1,4 +1,4 @@
 ---
 isIndex: false
-title: Cottage
+title: Scandinave
 ---

@@ -10,7 +10,7 @@ authors:
   - lea-morin
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1796398281/dfy-FdJTAlZaeOA-unsplash_szwwx2.jpg
-  credit: Photo by [DFY®](https://unsplash.com/@dfy_seoul) on [Unsplash](https://unsplash.com/)
+  credit: Photo de [DFY®](https://unsplash.com/@dfy_seoul) sur [Unsplash](https://unsplash.com/)
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam lacinia ligula non facilisis eleifend. Cras at gravida ipsum. Donec quam erat, fermentum nec commodo sed, tincidunt vitae nisl.

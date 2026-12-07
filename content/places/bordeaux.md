@@ -17,20 +17,20 @@ contact:
   x: '#'
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1773070987/zdenek-klein-hImNgLZlF6g-unsplash_farrbn.jpg
-  credit: Photo of [Zdenek Klein](https://unsplash.com/pt-br/@zdenekklein?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/)
+  credit: Photo de [Zdenek Klein](https://unsplash.com/pt-br/@zdenekklein?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) sur [Unsplash](https://unsplash.com/)
 blocks:
   - type: figure
     grid: small
     offset: end
     figure:
       src: https://res.cloudinary.com/uncinq/image/upload/v1773070948/clovis-wood-photography-d8PfS9nprEk-unsplash_u605w9.jpg
-      credit: Photo of [Clovis Wood Photography](https://unsplash.com/@clo_shooting?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/)
+      credit: Photo de [Clovis Wood Photography](https://unsplash.com/@clo_shooting?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) sur [Unsplash](https://unsplash.com/)
   - type: figure
     grid: medium
     offset: center
     figure:
       src: https://res.cloudinary.com/uncinq/image/upload/v1773070949/elliot-paris-fXLQpO4R1Eo-unsplash_o19oij.jpg
-      credit: Photo of [Elliot Paris](https://unsplash.com/@elliotparis?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/fr/photos/fXLQpO4R1Eo?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
+      credit: Photo de [Elliot Paris](https://unsplash.com/@elliotparis?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) sur [Unsplash](https://unsplash.com/fr/photos/fXLQpO4R1Eo?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
   - type: map
     location: '{"type":"Point","coordinates":[-0.5777967,44.8377012]}'
     zoom: 13

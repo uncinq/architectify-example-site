@@ -1,7 +1,8 @@
 ---
 isPage: true
 draft: false
-title: Legals mentions
+title: Mentions légales
+url: mentions-legales
 ---
 
 ## Fusce id imperdiet nunc
